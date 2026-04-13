@@ -1,107 +1,66 @@
- ### 🚀 Project Plan: "PyAI Academy"
+# 🚀 Project Plan: PyAI Academy
 
- Goal: An interactive, project-based learning platform that teaches Python through the implementation of an AI Agentic Workflow.
+## 🎯 Vision
+**PyAI Academy** is an interactive learning platform designed to teach Python programming through the lens of modern AI engineering. Instead of learning syntax in a vacuum, students learn Python by building increasingly complex AI agents, moving from simple prompt templates to sophisticated, tool-using autonomous agents.
 
- ────────────────────────────────────────────────────────────────────────────────
+---
 
- #### 🏗️ Phase 1: The Foundation (Python Fundamentals + RAG)
+## 🗺️ The Curriculum Roadmap
 
- Focus: Basic Python, Data Structures, and Information Retrieval.
- - Module 1: Variables & Strings $\rightarrow$ The Prompt Template.
-     - Python Concept: String manipulation, f-strings, and basic types.
-     - AI Task: Create a system that injects user input into a prompt template.
- - Module 2: Lists & Dictionaries $\rightarrow$ The Knowledge Base.
-     - Python Concept: Collections, iterating through data, and JSON parsing.
-     - AI Task: Implement a "Simple RAG" using a dictionary-based vector store (no external DB yet).
- - Module 3: Functions & Logic $\rightarrow$ The Orchestrator.
-     - Python Python: Parameters, return values, and if/else logic.
-     - AI Task: Use LangChain to chain the prompt and the retrieval function together.
+### Phase 1: The Foundations (The Prompt Engineer)
+*Focus: Syntax, Strings, and Basic Logic*
 
- #### 🧠 Phase 2: The Agentic Shift (OOP & Advanced Python)
+*   **Module 1: Strings & Templates**
+    *   **Python:** Strings, f-strings, basic types.
+    *   **AI Concept:** Prompt Engineering, System vs. User messages.
+    *   **Project:** A "Persona Generator" that uses f-strings to wrap user input into a predefined persona template.
+*   **Module 2: Control Flow & Logic**
+    *   **Python:** `if/else`, `while` loops, basic operators.
+    *   **AI Concept:** Deterministic logic vs. Probabilistic AI.
+   *   **Project:** A "Safety Guardrail" script that intercepts prompts containing forbidden keywords before they reach the LLM.
 
- Focus: Moving from scripts to scalable software architectures.
- - Module 4: Classes & Objects $\rightarrow$ Building the "Agent" Class.
-     - Python Concept: OOP, self, __init__, and State Management.
-     - AI Task: Encapsulate the LLM, memory, and tools within a single Agent class.
- - Module 5: Error Handling & Try/Except $\rightarrow$ Robust Tool Use.
-     - Python Concept: Exception handling, logging, and debugging.
-     - AI Task: Creating "Tools" (e.g., a web search tool) that can fail gracefully without crashing the Agent.
- - Module 6: Decorators $\rightarrow$ Implementing Observability.
-     - Python Concept: Higher-order functions and @decorators.
-     - AI Task: Write a @trace decorator to log every LLM call to a simulated dashboard (prelude to LangSmith/Langfuse).
+### Phase 2: The Architect (Data & Structure)
+*Focus: Collections, Dictionaries, and External Data*
 
- #### 🏗️ Phase 3: Scalability & Production (Async & APIs)
+*   **Module 3: Data Structures & Context**
+    *   **Python:** Lists, Dictionaries, JSON parsing.
+    *   **AI Concept:** Managing Context Windows & Chat History.
+    *   **Project:** A "Chat Memory" system that stores and retrieves the last $N$ messages in a dictionary.
+*   **Module 4: Functions & Modular Logic**
+    *   **Python:** Functions, arguments, `*args`, `**kwargs`.
+    *   **AI Concept:** Tool Calling (The precursor to Function Calling).
+    *   **Project:** A "Modular Prompt Factory" where different functions generate different types of prompts.
 
- Focus: Preparing the application for real-world deployment.
- - Module 7: Asyncio $\rightarrow$ Parallel Tool Execution.
-     - Python Concept: async/await, concurrency, and non-blocking I/O.
-     - AI Task: Allowing the Agent to call multiple tools (e.g., Search + Calculator) simultaneously.
- - Module 8: API Development (FastAPI) $\rightarrow$ Serving your Agent.
-     - Python Concept: HTTP methods, Request/Response cycles, and Pydantic models.
-     - AI Task: Wrapping the Agent class in a REST API so a frontend can interact with it.
- - Module 9: Testing & Pytest $\rightarrow$ Evaluating Agent Reliability.
-     - Python Concept: Unit testing, integration testing, and Mocking.
-     - AI Task: Creating "Evaluator" tests to ensure the Agent's answers meet a certain accuracy threshold.
+### Phase 3: The Engineer (The Agentic Workflow)
+*Focus: I/O, Error Handling, and Integration*
 
- ────────────────────────────────────────────────────────────────────────────────
+*   **Module 5: Error Handling & Robustness**
+    *   **Python:** `try/except`, custom exceptions, logging.
+    *   **AI Concept:** Self-Correction & Hallucination Mitigation.
+    *   **Project:** An "Auto-Correcting Agent" that re-runs a prompt if the LLM output fails a regex validation.
+*   **Module 6: APIs & The Real World**
+    *   **Python:** `requests`, JSON APIs, Environment Variables.
+    *   **AI Concept:** Tool Use / Function Calling (ReAct pattern).
+    *   **Project:** A "Weather Agent" that uses a Python function to fetch real-time weather data and provides it to the LLM as context.
 
- ### 🛠️ Proposed Tech Stack
+### Phase 4: The Professional (Scalability & Production)
+*Focus: Asynchronous Programming & Deployment*
 
- - Frontend: React.js with Tailwind CSS (for a modern, "developer-doc" aesthetic).
- - Backend: FastAPI (Python) to host the educational modules and the "Live Agent" demo.
- - Content Delivery: Markdown-based curriculum (using MDX) to allow for interactive code playgrounds.
- - Deployment: Vercel (Frontend) and Fly.io or Railway (Backend).
+*   **Module 7: Asynchronous Python**
+    *   **Python:** `asyncio`, `await`, `async` functions.
+    *   **AI Concept:** Parallel Agent Execution & Latency Management.
+    *   **Project:** A "Multi-Agent Researcher" that queries three different sources concurrently.
+*   **Module 8: Deployment & APIs**
+    *   **Python:** FastAPI, Web Servers, Docker.
+    *   **AI Concept:** Serving Models as a Service (MaaS).
+    *   **Project:** Deploying the entire Agent system as a production-ready API endpoint.
 
- ### 📈 Summary of Learning Outcomes
+---
 
- ┌──────────────┬──────────────────────────┬───────────────────────────────────────────────┐
- │ Level        │ Python Mastery           │ AI Engineering Mastery                        │
- ├──────────────┼──────────────────────────┼───────────────────────────────────────────────┤
- │ Beginner     │ Syntax, Loops, Types     │ Prompt Engineering, Basic Chains              │
- ├──────────────┼──────────────────────────┼───────────────────────────────────────────────┤
- │ Intermediate │ OOP, Decorators, Modules │ Tool Use, RAG, Memory Management              │
- ├──────────────┼──────────────────────────┼───────────────────────────────────────────────┤
- │ Advanced     │ Async, APIs, Testing     │ Agentic Workflows, Observability, Scalability │
- └──────────────┴──────────────────────────┴───────────────────────────────────────────────┘
+## 🛠️ Tech Stack
+*   **Language:** Python 3.10+
+*   **Core Libraries:** `pydantic` (Data validation), `openai`/`anthropic` (LLM integration), `FastAPI` (API layer), `pytest` (Testing).
+*   **Environment:** Jupyter Notebooks (for learning) & VS Code (for building).
 
-   ## Overview
-   A curriculum designed to teach Python programming through the lens of building modern AI-driven applications.
-
-   ## Core Curriculum
-
-   ### Module 1: The Basics & Prompt Engineering
-   - **Python Focus:** Variables, Data Types, String Manipulation.
-   - **AI Focus:** Prompt construction, Temperature, System Messages.
-   - **Project:** A script that takes user input and applies advanced prompting templates.
-
-   ### Module 2: Logic & Control Flow
-   - **Python Focus:** If/Else, Loops, Error Handling (try/except).
-   - **AI Focus:** Managing LLM responses and handling API errors.
-   - **Project:** A "Smart Chatbot" that validates user input before sending it to an LLM.
-
-   ### Module 3: Data Structures & Context Management
-   - **Python Focus:** Lists, Dictionaries, JSON.
-   - **AI Focus:** Managing Chat History, Token limits, Context Windows.
-   - **Project:** A chatbot that remembers the last 5 exchanges in a conversation.
-
-   ### Module 4: Functions & Modular AI
-   - **Python Focus:** Functions, Arguments, Return values.
-   - **AI Focus:** Tool calling (Function Calling), Modularizing prompts.
-   - **Project:** An AI agent that can "decide" to call a specific Python function (e.g., a calculator) based on the prompt.
-
-   ### Module 5: Asynchronous Programming & APIs
-   - **Python Focus:** `asyncio`, `httpx`, API integration.
-   - **AI Focus:** Streaming responses, latency management, calling external APIs.
-   - **Project:** A real-time weather assistant that fetches data from a live API based on user queries.
-
-   ### Module 6: Deployment & Production-Ready AI
-   - **Python Focus:** Environments, `pip`, `FastAPI`, Docker basics.
-   - ** **AI Focus:** Monitoring, Evaluation (Evals), and Cost Management.
-   - **Project:** Deploying the final agent as a REST API endpoint using FastAPI.
-
-   ## Learning Outcomes
-   - Proficient in Python fundamentals.
-   - Ability to integrate LLMs into software workflows.
-   - Understanding of the "Agentic" paradigm of AI.
-   - Skills in building production-ready, scalable AI microservices.
-   """
+## 📈 Learning Outcomes
+By the end of this course, a student will transition from **"I know some Python"** to **"I can build, test, and deploy production-grade AI agents."**
